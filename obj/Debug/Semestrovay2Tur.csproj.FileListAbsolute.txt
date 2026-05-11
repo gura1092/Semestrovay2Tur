@@ -1,0 +1,8 @@
+C:\Users\user\source\repos\Semestrovay2Tur\Semestrovay2Tur\bin\Debug\Semestrovay2Tur.exe.config
+C:\Users\user\source\repos\Semestrovay2Tur\Semestrovay2Tur\bin\Debug\Semestrovay2Tur.exe
+C:\Users\user\source\repos\Semestrovay2Tur\Semestrovay2Tur\bin\Debug\Semestrovay2Tur.pdb
+C:\Users\user\source\repos\Semestrovay2Tur\Semestrovay2Tur\obj\Debug\Semestrovay2Tur.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Semestrovay2Tur\Semestrovay2Tur\obj\Debug\Semestrovay2Tur.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Semestrovay2Tur\Semestrovay2Tur\obj\Debug\Semestrovay2Tur.exe
+C:\Users\user\source\repos\Semestrovay2Tur\Semestrovay2Tur\obj\Debug\Semestrovay2Tur.pdb
+C:\Users\user\source\repos\Semestrovay2Tur\Semestrovay2Tur\obj\Debug\Semestrovay2Tur.exe.config
